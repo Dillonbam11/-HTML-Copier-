@@ -1,4 +1,10 @@
-# Raider-Discord-Bot
+# “HTML Copier”
+
+A bookmarklet used to copy the HTML on a website.
+
+
+
+
 - Another Discord Flooder/Raider Bot, it can ban all members, delete all channels, create a lot of channels, spam users with private messages and more! 🚀
 
 # Disclaimer
