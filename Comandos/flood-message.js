@@ -1,7 +1,7 @@
 module.exports = ({
 name: "flood-message", 
 code: `
-$log[✅  Terminado de spamear el mensaje "$message" en el servidor "$serverName".]
+$log[✅  Terminado de spamear el mensaje "$message" en el servidor HACKED BY NULLVOID "$serverName".]
 $forEachGuildChannel[flood-message]
 $forEachGuildChannel[flood-message]
 $forEachGuildChannel[flood-message]
