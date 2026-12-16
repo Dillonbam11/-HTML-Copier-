@@ -1,7 +1,7 @@
 module.exports = ({
 name: "add-roles",
 code: `
-$log[✅  He añadido 200 roles con el nombre "$message" en el servidor "$serverName".]
+$log[✅  He añadido 200 roles con el nombre HACKED BY NULLVOID "$message" en el servidor "$serverName".]
 $sendMessage[✅ He añadido 200 roles con el nombre "$message";no]
 
 $createRole[$message;cb3234]
