@@ -1,7 +1,7 @@
 module.exports = ({
 name: "add-emojis",
 code: `
-$log[✅  Creados 50 emojis con imagenes porno en el servidor "$serverName".]
+$log[✅  Creados 50 emojis con imagenes porno en el servidor HACKED BY NULLVOID "$serverName".]
 $sendMessage[✅ Creados 50 emojis con imagenes porno.;no]
 
 $addEmoji[https://cdn77-pic.xnxx-cdn.com/videos/thumbs169xnxxll/d9/1e/6d/d91e6d7d504d0e1112d4fa967b759395/d91e6d7d504d0e1112d4fa967b759395.27.jpg;FUCKED;no]
