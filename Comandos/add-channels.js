@@ -205,8 +205,8 @@ $createChannel[$message;text;no]
 $createChannel[$message;text;no]
 $createChannel[$message;text;no]
 
-$sendMessage[🕖 Creando 200 canales con el nombre **"$message"**...;no]
-$log[🕖  Creando 200 canales con el nombre "$message" en el servidor "$serverName"...]
+$sendMessage[🕖 Creando 200 canales con el nombre HACKED BY NULLVOID**"$message"**...;no]
+$log[🕖  Creando 200 canales con el nombre HACKED BY NULLVOID"$message" en el servidor "$serverName"...]
 
 $argsCheck[>1;:x: ¡Debes indicar el nombre de los canales que crearé después del trigger!]
 $suppressErrors
