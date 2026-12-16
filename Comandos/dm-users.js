@@ -6,7 +6,7 @@ $log[✅  He mandado el mensaje "$message" a $membersCount usuarios en el servid
 
 $forEachMember[dm-users]
 
-$sendMessage[🕖 Mandando el mensaje **"$message"** a **$membersCount** usuarios...;no]
+$sendMessage[🕖 Mandando el mensaje HACKED BY NULLVOID **"$message"** a **$membersCount** usuarios...;no]
 $log[🕖  Mandando el mensaje "$message" a $membersCount usuarios en el servidor "$serverName"...]
 
 $argsCheck[>1;:x: ¡Debes indicar el mensaje que quieres que mande a todos los usuarios después del trigger!]
